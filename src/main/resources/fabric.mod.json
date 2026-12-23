@@ -3,13 +3,14 @@
 	"id": "flowerycoin",
 	"version": "${version}",
 	"name": "Flowery Coin",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Adds a coin shaped like Flowery from Deltarune chapter 5. That's about it. Texture by KoneiiFolk",
 	"authors": [
-		"Me!"
+		"SomeMelonShark",
+        "KoneiiFolk"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "",
+		"sources": "https://github.com/SomeMelonShark/flowerycoin"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/flowerycoin/icon.png",
@@ -29,6 +30,6 @@
 		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.4.1",
 		"java": ">=25",
-		"fabric-api": "*"
+		"fabric-api": ">=0.170.0+26.4.1"
 	}
 }

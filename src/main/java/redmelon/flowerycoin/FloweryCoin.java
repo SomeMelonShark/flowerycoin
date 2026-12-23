@@ -6,6 +6,7 @@ import net.minecraft.resources.Identifier;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import redmelon.flowerycoin.item.ModItems;
 
 public class FloweryCoin implements ModInitializer {
 	public static final String MOD_ID = "flowerycoin";
@@ -13,6 +14,7 @@ public class FloweryCoin implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+        ModItems.registerModItems();
 	}
 
 	public static Identifier id(String path) {
