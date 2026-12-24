@@ -10,11 +10,12 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import redmelon.flowerycoin.FloweryCoin;
+import redmelon.flowerycoin.item.custom.FloweryCoinItem;
 
 import java.util.function.Function;
 
 public class ModItems {
-    public static final Item FLOWERY_COIN = registerItem("flowery_coin", Item::new);
+    public static final Item FLOWERY_COIN = registerItem("flowery_coin", FloweryCoinItem::new);
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
         return Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(FloweryCoin.MOD_ID, name),

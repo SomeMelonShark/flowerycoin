@@ -1,0 +1,13 @@
+{
+  "flowery_coin_use": {
+    "sounds": [
+      "flowerycoin:blingo",
+      "flowerycoin:flowery",
+      "flowerycoin:jarona",
+      "flowerycoin:little_guy",
+      "flowerycoin:serving",
+      "flowerycoin:to_plant"
+    ],
+    "subtitle": "sounds.flowerycoin.use"
+  }
+}

@@ -1,3 +1,6 @@
 {
-  "item.flowerycoin.flowery_coin": "Flowery Coin"
+  "item.flowerycoin.flowery_coin": "Flowery Coin",
+  "item.flowerycoin.tooltip": "Heh, it's my Jacurrency!",
+
+  "sounds.flowerycoin.use": "Coin Flowerys"
 }
